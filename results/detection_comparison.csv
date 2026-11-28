@@ -1,0 +1,6 @@
+,Autoencoder,Isolation Forest
+precision,0.9409,0.9115
+recall,0.8068,0.5315
+f1,0.8687,0.6715
+false_positive_rate,0.0483,0.0492
+roc_auc,0.9453,0.9053
