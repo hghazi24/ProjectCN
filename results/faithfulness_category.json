@@ -1,0 +1,12 @@
+{
+  "n": 1000,
+  "mean_drop_fast_blamed_category": 0.886647641658783,
+  "mean_drop_random_other_category": -1.2856968641281128,
+  "mean_drop_random_same_size_features": -4.432488441467285,
+  "fast_beats_other_category_rate": 0.938,
+  "shap_subset_n": 20,
+  "subset_mean_drop_shap_category": 0.947821319103241,
+  "subset_mean_drop_fast_category": 0.8540641665458679,
+  "subset_mean_drop_random_other_category": 0.0982479378581047,
+  "shap_and_fast_blame_same_category_rate": 0.75
+}

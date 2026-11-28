@@ -1,0 +1,6 @@
+row_0,packet size,timing
+DoS GoldenEye,0.645,0.355
+DoS Hulk,0.935,0.065
+DoS Slowhttptest,0.18,0.82
+DoS slowloris,0.05,0.95
+PortScan,0.285,0.715

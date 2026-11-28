@@ -1,0 +1,23 @@
+{
+  "seconds_per_explanation": {
+    "SHAP (KernelExplainer)": 0.038534115003130864,
+    "Fast, one at a time": 0.006140665333368815,
+    "Fast, batched": 9.738399996422231e-06
+  },
+  "speedup_vs_shap_one_at_a_time": 6.275234508178409,
+  "faithfulness_mean_score_drop_after_resetting_top_k": {
+    "k": 5,
+    "fast_top_k_all_connections": -2.76802396774292,
+    "random_k_all_connections": -1.269634485244751,
+    "same_subset_n": 20,
+    "fast_top_k_subset": -0.7831195592880249,
+    "shap_top_k_subset": -0.4380141794681549,
+    "random_k_subset": -0.3962872624397278
+  },
+  "n_fast_explained": 1000,
+  "n_shap_explained": 20,
+  "shap_settings": {
+    "background": 50,
+    "nsamples": 200
+  }
+}

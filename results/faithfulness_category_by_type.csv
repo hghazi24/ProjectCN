@@ -1,0 +1,6 @@
+type,fast,other_category,random_same_size
+DoS GoldenEye,0.951,-5.231,-8.068
+DoS Hulk,0.675,-0.625,-1.691
+DoS Slowhttptest,0.955,-0.008,-8.246
+DoS slowloris,0.984,0.088,-2.507
+PortScan,0.868,-0.653,-1.651
